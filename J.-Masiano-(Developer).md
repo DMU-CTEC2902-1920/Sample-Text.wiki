@@ -5,3 +5,5 @@ As well as my technical skills, I am also an effective communicator and have goo
 My job in the team as developer will be to develop components of the website using my C#, HTML and CSS programming skills, this can be any part of the system, including the Model, View and Controller.
 
 As part of the team I will be collaborating with other developers in the team using GitHub and other methods of communication. In order to resolve problems collaboratively, I will be using GitHub and also meeting with other developers to go over issues and help resolve problems.
+
+Presently, I have used my graphic design skills to contribute a set of screen designs incorporating a dmuBlogger logo for the project, as well as an accompanying storyboard. I have provided feedback and discussion regarding the ERD and Use Case Diagram and also provided support to other team members who needed it.
