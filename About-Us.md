@@ -1,3 +1,5 @@
+## Our Story
+
 Team _SampleText_ has formed around November 2019.
 
 ![Logo](https://i.postimg.cc/k4J7Y0xK/logo.png)
@@ -8,6 +10,8 @@ Since the group was established we worked hard on creating various types of docu
 
 **dmuBlogger** is our first, serious, large-scale application. The future of the team depends on whether we can finalize the project or not. As of now, we are full of expectations. Time is running out fast, yet, we stay strong and motivated.
 
+## Read more about us down below
+
 Ben's personal page: [Click Here](https://github.com/DMU-CTEC2902-1920/Sample-Text/wiki/Ben-Jones-(Developer))
 
 Zeb's personal page: [Click Here](https://github.com/DMU-CTEC2902-1920/Sample-Text/wiki/J.-Masiano-(Developer))
@@ -16,4 +20,4 @@ Adam's personal page: [Click Here](https://github.com/DMU-CTEC2902-1920/Sample-T
 
 Reman's personal page: [Click Here](https://github.com/DMU-CTEC2902-1920/Sample-Text/wiki/Muhammad-Reman)
 
-Live long Team _SampleText_.
+### Live long Team _SampleText_!
