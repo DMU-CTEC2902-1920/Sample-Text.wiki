@@ -8,7 +8,7 @@ This wiki mostly serves as a documentation for the dmuBlogger developers, howeve
 | __About Us__ | __Licensing Rules__ | __Documentation__ |
 |-------------|------------|------------|
 | [Team SampleText](https://github.com/DMU-CTEC2902-1920/Sample-Text/wiki/About-Us) | [dmuBlogger & MIT](https://github.com/DMU-CTEC2902-1920/Sample-Text/wiki/Licensing-Rules) | [Complete Code Base](https://github.com/DMU-CTEC2902-1920/Sample-Text/wiki/Documentation) |
-| Logo of SampleText | Logo of dmuBlogger | Icons of code |
+| ![Logo](https://i.postimg.cc/k4J7Y0xK/logo.png) | Logo of dmuBlogger | Icons of code |
 | Read more about our team and how we work to achieve the goals | If you like our project and would like to make use of individual parts, or, even create something more, read our licensing terms | Find full documentation of the project here |
 
 ## Could not find what you were looking for? Contact us directly!
