@@ -1,4 +1,4 @@
-Hi! I'm Ben Jones, a developer in the _SampleText_ group. I chose the developer role because I find programming to be my strong suite compared to other roles like the analyst.
+Hi! I'm Ben Jones, a developer in the _SampleText_ group. I chose the developer role because I find programming to be my strong suit compared to other roles like the analyst.
 
 So far we've been in the planning stages, and I've contributed to the group by participating in the discussion and checking over documentation like the entity relationship diagram or the use case diagram.
 
